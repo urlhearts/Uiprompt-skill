@@ -68,6 +68,7 @@
     "LICENSE",
     "PACKAGE_MANIFEST.json",
     "agents/openai.yaml",
+    "showcase/",
     "examples/",
     "references/prompt-contract.md",
     "references/implementation-exactness.md",
@@ -114,5 +115,5 @@
     "all_pass_validator": true
   },
   "repository": "https://github.com/urlhearts/Uiprompt-skill",
-  "homepage": "https://github.com/urlhearts/Uiprompt-skill"
+  "homepage": "https://urlhearts.github.io/Uiprompt-skill/"
 }

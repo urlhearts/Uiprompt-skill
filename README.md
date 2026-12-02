@@ -106,9 +106,9 @@ The `examples/` directory contains three validator-clean English prompts across 
 
 | Example | Archetype | Routes | What to inspect |
 | --- | --- | --- | --- |
-| Chromatic | Art-directed color museum | 1 | Aperture money shot, scroll-linked room focus, artwork chamber, persistent notes |
-| Serein | Editorial architecture studio | 3 | Coastal drawing system, project filtering, shortlist drawer, inquiry state |
-| Signal Room | Production dashboard | 5 | Broadcast dial hero, episode run sheet, guest readiness, release recovery |
+| Chromatic | Art-directed color museum | 1 | [Live demo](https://urlhearts.github.io/Uiprompt-skill/demos/#/chromatic) · [Prompt](examples/01-data-story-single-route.md) · aperture money shot, scroll-linked room focus, persistent notes |
+| Serein | Editorial architecture studio | 3 | [Live demo](https://urlhearts.github.io/Uiprompt-skill/demos/#/serein) · [Prompt](examples/02-editorial-three-routes.md) · coastal drawing system, project filtering, shortlist state |
+| Signal Room | Production dashboard | 5 | [Live demo](https://urlhearts.github.io/Uiprompt-skill/demos/#/signal-room) · [Prompt](examples/03-dashboard-five-routes.md) · broadcast dial hero, episode run sheet, release recovery |
 
 ```bash
 python3 scripts/validate_prompt.py examples/01-data-story-single-route.md
@@ -130,6 +130,7 @@ prompt-skill/
 ├── LICENSE                       # CC BY-NC 4.0
 ├── PACKAGE_MANIFEST.json         # Packaging metadata
 ├── agents/openai.yaml            # Codex display and default invocation
+├── showcase/                     # Public Pages showcase and three live demos
 ├── examples/                     # Three validator-clean English prompts
 │   ├── 01-data-story-single-route.md
 │   ├── 02-editorial-three-routes.md

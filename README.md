@@ -1,5 +1,12 @@
 # Prompt Skill 0.4.0
 
+[![Prompt Skill — Stop describing a vibe. Specify the build.](showcase/assets/social-preview.png)](https://urlhearts.github.io/Uiprompt-skill/)
+
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-111111)](LICENSE)
+[![Version](https://img.shields.io/badge/version-0.4.0-111111)](CHANGELOG.md)
+[![Specimens](https://img.shields.io/badge/specimens-1%20%2F%203%20%2F%205%20routes-111111)](https://urlhearts.github.io/Uiprompt-skill/)
+[![Install](https://img.shields.io/badge/install-npx%20skills%20add-111111)](#install)
+
 Turn a rough website idea into a rich, English build prompt that another AI coding agent can execute without inventing the product, the content, or the motion system.
 
 This is not a website generator and does not reproduce a source template. At runtime it produces one self-contained `prompt.md`: a mission, a real content model, route and section contracts, a visual direction, a concrete motion system, interaction states, technical boundaries, and acceptance checks that can be demonstrated.
@@ -100,15 +107,15 @@ A request such as “beautiful, smooth animation” is not accepted as a specifi
 - what `prefers-reduced-motion` removes or replaces while preserving meaning;
 - how the motion can be proven in acceptance with a recording or reproducible steps.
 
-## Examples
+## Live specimens
 
-The `examples/` directory contains three validator-clean English prompts across different route scales:
+Three prompts, three route scales. Every card below is a live build made from the prompt linked under it — not a mockup. Open any card to operate the page.
 
-| Example | Archetype | Routes | What to inspect |
-| --- | --- | --- | --- |
-| Chromatic | Art-directed color museum | 1 | [Live demo](https://urlhearts.github.io/Uiprompt-skill/demos/#/chromatic) · [Prompt](examples/01-data-story-single-route.md) · aperture money shot, scroll-linked room focus, persistent notes |
-| Serein | Editorial architecture studio | 3 | [Live demo](https://urlhearts.github.io/Uiprompt-skill/demos/#/serein) · [Prompt](examples/02-editorial-three-routes.md) · coastal drawing system, project filtering, shortlist state |
-| Signal Room | Production dashboard | 5 | [Live demo](https://urlhearts.github.io/Uiprompt-skill/demos/#/signal-room) · [Prompt](examples/03-dashboard-five-routes.md) · broadcast dial hero, episode run sheet, release recovery |
+| [![Chromatic — a one-route color museum with a concentric aperture hero](showcase/assets/cases/chromatic.webp)](https://urlhearts.github.io/Uiprompt-skill/demos/#/chromatic) | [![Serein — a three-route coastal architecture studio with a large serif wordmark](showcase/assets/cases/serein.webp)](https://urlhearts.github.io/Uiprompt-skill/demos/#/serein) | [![Signal Room — a five-route podcast production desk with an analog tuner](showcase/assets/cases/signal-room.webp)](https://urlhearts.github.io/Uiprompt-skill/demos/#/signal-room) |
+| --- | --- | --- |
+| **Chromatic** · 1 route<br>Aperture money shot · scroll-linked room focus · persistent notes | **Serein** · 3 routes<br>Coastal drawing system · project filtering · shortlist state | **Signal Room** · 5 routes<br>Broadcast dial hero · episode run sheet · release recovery |
+
+Prompts: [Chromatic](examples/01-data-story-single-route.md) · [Serein](examples/02-editorial-three-routes.md) · [Signal Room](examples/03-dashboard-five-routes.md). All three pass the validator with zero errors and zero warnings.
 
 ```bash
 python3 scripts/validate_prompt.py examples/01-data-story-single-route.md

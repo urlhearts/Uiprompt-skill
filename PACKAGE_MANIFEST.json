@@ -1,0 +1,118 @@
+{
+  "name": "prompt-skill",
+  "version": "0.4.0",
+  "created": "2026-12-02",
+  "format": "portable Codex skill directory",
+  "entrypoint": "SKILL.md",
+  "archive_root": "prompt-skill/",
+  "license": "CC BY-NC 4.0",
+  "compatibility": {
+    "codex_skill_roots": [
+      "$HOME/.codex/skills",
+      "$CODEX_HOME/skills"
+    ],
+    "python": ">=3.10",
+    "runtime_dependencies": "Python standard library only",
+    "validation_dependencies": "PyYAML only for the host quick_validate.py"
+  },
+  "output": {
+    "primary_artifact": "prompt.md",
+    "implements_pages": false,
+    "ships_website_code": false
+  },
+  "knowledge": {
+    "archetype_cards": 18,
+    "contract_sections": 15,
+    "rubric_items": 14,
+    "rubric_total_points": 28,
+    "source_templates_reviewed": 303,
+    "source_prompt_text_included": false,
+    "source_template_ids_included": false,
+    "source_assets_included": false,
+    "always_required_sections": 14,
+    "conditional_sections": [
+      "Variables"
+    ],
+    "required_sections": 14,
+    "rubric_delivery_threshold": 24
+  },
+  "corpus": {
+    "expanded_contracts": 224,
+    "condensed_public_prompts": 79,
+    "single_route_expanded": 163,
+    "multi_route_expanded": 60,
+    "median_words": 3046,
+    "median_variables": 5,
+    "vite_prompts": 303,
+    "react_prompts": 276,
+    "tailwind_prompts": 250
+  },
+  "defaults": {
+    "prompt_language": "en",
+    "interface_language": "follow the user; declare separately from prompt language",
+    "route_model": "task-driven: 1, 2-4, or 5-8 routes",
+    "content_objects": "4-7 with 4-8 fields, 2-3 states, relations, and 2-3 samples each",
+    "sections_per_route": "5-7 substantive",
+    "single_route_length_words": "2200-3500",
+    "multi_route_length_words": "3000-5500",
+    "motion_system": "signature motion, entrance, scroll, micro-interactions, state transitions, timing/easing, performance budget, reduced motion, proof",
+    "variables": "only for reusable templates, 3-6",
+    "demo_boundary": "always explicit when there is no backend"
+  },
+  "included": [
+    "SKILL.md",
+    "README.md",
+    "VERSION",
+    "CHANGELOG.md",
+    "NOTICE.md",
+    "LICENSE",
+    "PACKAGE_MANIFEST.json",
+    "agents/openai.yaml",
+    "examples/",
+    "references/prompt-contract.md",
+    "references/implementation-exactness.md",
+    "references/visual-direction.md",
+    "references/quality-rubric.md",
+    "references/corpus-notes.md",
+    "knowledge/archetypes.json",
+    "provenance/corpus-profile.json",
+    "assets/prompt-skeleton.md",
+    "scripts/validate_prompt.py",
+    "tests/__init__.py",
+    "tests/test_validate_prompt.py"
+  ],
+  "excluded": [
+    "templates/ source corpus",
+    "template prompt.md and DESIGN.md bodies",
+    "brand assets, images, fonts",
+    ".pytest_cache/",
+    "__pycache__/",
+    "*.pyc",
+    ".DS_Store",
+    "node_modules/",
+    "host-specific absolute paths"
+  ],
+  "verification": {
+    "structure": "quick_validate.py reports: Skill is valid!",
+    "self_tests": "python3 tests/test_validate_prompt.py -v",
+    "self_tests_expected": "30 passed",
+    "prompt_validator": "python3 scripts/validate_prompt.py prompt.md"
+  },
+  "examples": {
+    "count": 3,
+    "language": "en",
+    "names": [
+      "Chromatic",
+      "Serein",
+      "Signal Room"
+    ],
+    "route_models": [
+      "1 route",
+      "3 routes",
+      "5 routes"
+    ],
+    "all_pass_validator": true
+  },
+  "repository": "https://github.com/urlhearts/Uiprompt-skill",
+  "homepage": "https://github.com/urlhearts/Uiprompt-skill"
+}

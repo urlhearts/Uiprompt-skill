@@ -1,0 +1,102 @@
+{
+  "version": "1.0.0",
+  "generated": "2026-12-02",
+  "source": {
+    "repository": "https://github.com/liyupi/awesome-vibe-coding-websites",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "template_count": 303,
+    "body_files_included": false
+  },
+  "counts": {
+    "template_directories": 303,
+    "prompt_documents": 303,
+    "design_documents": 303,
+    "expanded_prompt_contracts": 224,
+    "condensed_public_prompts": 79
+  },
+  "expanded_contract": {
+    "headings": ["Brief", "Stack", "Variables", "Design", "Pages & Sections", "Assets", "Don'ts"],
+    "heading_presence": {
+      "Brief": 303,
+      "Stack": 303,
+      "Variables": 303,
+      "Design": 224,
+      "Pages & Sections": 224,
+      "Assets": 224,
+      "Don'ts": 224
+    }
+  },
+  "routes": {
+    "route_counts_for_expanded_prompts": {
+      "0_condensed_only": 79,
+      "1": 163,
+      "2": 28,
+      "3": 16,
+      "4": 8,
+      "5": 3,
+      "6": 4,
+      "8": 1,
+      "16": 1
+    },
+    "single_route_expanded": 163,
+    "multi_route_expanded": 60
+  },
+  "length": {
+    "unit": "whitespace_words",
+    "minimum": 399,
+    "p10": 805,
+    "median": 3046,
+    "mean": 3113,
+    "p90": 5655,
+    "maximum": 11237
+  },
+  "variables": {
+    "count_distribution": {
+      "3": 9,
+      "4": 16,
+      "5": 132,
+      "6": 108,
+      "7": 38
+    },
+    "median": 5,
+    "note": "Variables appear in every expanded public prompt because those prompts double as reusable templates. One-off prompts should fill values instead."
+  },
+  "stack_signals": {
+    "vite_prompts": 303,
+    "react_prompts": 276,
+    "tailwind_prompts": 250,
+    "note": "The corpus is Vite-first. This is evidence of a common delivery shape, not a requirement for every new prompt."
+  },
+  "coverage_signals": {
+    "audience_goal_tone_lines": 303,
+    "backend_boundary_mentions": 303,
+    "reduced_motion_mentions": 303,
+    "mobile_mentions": 241,
+    "focus_mentions": 204,
+    "local_storage_mentions": 202,
+    "console_error_mentions": 194,
+    "keyboard_mentions": 181,
+    "desktop_1440_mentions": 207,
+    "mobile_390_mentions": 224,
+    "demo_mentions": 221
+  },
+  "distilled_findings": [
+    "The strongest prompts define a concrete content object before describing layout.",
+    "Audience, goal, and tone are universal, but tone must be translated into observable writing and visual choices.",
+    "A single route is a valid complete product; route count should follow task complexity.",
+    "Exact page-section contracts are more useful than page-count rules.",
+    "Assets, dependency licenses, and build boundaries are part of the prompt, not implementation cleanup.",
+    "Negative constraints prevent generic template drift; acceptance criteria prove the constraints held.",
+    "Demo honesty is a recurring product boundary, especially when no backend exists.",
+    "Variables are for reusable templates, not a substitute for making decisions.",
+    "The corpus is verbose because it encodes fixed layouts; a new prompt should preserve decision density, not word count.",
+    "Structural ideas can be abstracted, but source copy, brands, assets, code, and complete layouts must not be copied."
+  ],
+  "runtime_abstraction": {
+    "archetype_cards": 18,
+    "source_prompt_text_included": false,
+    "source_template_ids_included": false,
+    "method": "Aggregate structural statistics plus independently written experience cards; no template body is bundled."
+  }
+}

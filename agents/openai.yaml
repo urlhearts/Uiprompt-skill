@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Skill"
+  short_description: "Turn a rough web idea into a rich, motion-ready build prompt"
+  default_prompt: "Use $prompt-skill to turn this idea into a rich, English, motion-ready build prompt with concrete content, interaction states, and acceptance checks."
